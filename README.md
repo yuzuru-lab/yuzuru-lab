@@ -1,16 +1,15 @@
-## Hi there 👋
+# yuzuru-lab
+業務改善・自動化・小規模CLIツールの学習用アカウント。
 
-<!--
-**yuzuru-lab/yuzuru-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Pythonを中心に、ファイル整理、CSV加工、ログ整理など、
+身近な課題をコードで改善することをテーマにしています。
 
-Here are some ideas to get you started:
+## Learning
+- Python
+- Git / GitHub
+- CLI tools
+- Automation
+- AWS (beginner)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+- file-extension-sorter
